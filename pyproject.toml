@@ -1,0 +1,13 @@
+[project]
+name = 'receipt-summary-cli'
+version = '0.1.0'
+description = 'Summarize transaction receipts from JSON files.'
+authors = [{ name = 'Liam Hayes' }]
+requires-python = '>=3.10'
+dependencies = []
+
+[project.scripts]
+receipt = 'receipt_parser:main'
+
+[tool.setuptools]
+py-modules = ['receipt_parser']
